@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Bootcamp/Code-20251130T161422Z-1-001/Code/mlruns/251740402572788585/cc4d05a48a3c452fbb56804968dc7f3b/artifacts
+end_time: 1771502798944
+entry_point_name: ''
+experiment_id: '251740402572788585'
+lifecycle_stage: active
+run_id: cc4d05a48a3c452fbb56804968dc7f3b
+run_name: Linear_Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771502793541
+status: 3
+tags: []
+user_id: thisi

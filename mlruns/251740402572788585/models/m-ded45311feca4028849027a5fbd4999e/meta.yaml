@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Bootcamp/Code-20251130T161422Z-1-001/Code/mlruns/251740402572788585/models/m-ded45311feca4028849027a5fbd4999e/artifacts
+creation_timestamp: 1771502793596
+experiment_id: '251740402572788585'
+last_updated_timestamp: 1771502798102
+model_id: m-ded45311feca4028849027a5fbd4999e
+model_type: null
+name: linear_model
+source_run_id: cc4d05a48a3c452fbb56804968dc7f3b
+status: 2
+status_message: null

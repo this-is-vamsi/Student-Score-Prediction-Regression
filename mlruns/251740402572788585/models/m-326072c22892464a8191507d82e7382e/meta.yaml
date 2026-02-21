@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Bootcamp/Code-20251130T161422Z-1-001/Code/mlruns/251740402572788585/models/m-326072c22892464a8191507d82e7382e/artifacts
+creation_timestamp: 1771502798981
+experiment_id: '251740402572788585'
+last_updated_timestamp: 1771502801680
+model_id: m-326072c22892464a8191507d82e7382e
+model_type: null
+name: polynomial_model_degree_2
+source_run_id: 93b91f91f1164cb8a03cdafef9a48e31
+status: 2
+status_message: null

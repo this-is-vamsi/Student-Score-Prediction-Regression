@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Bootcamp/Code-20251130T161422Z-1-001/Code/mlruns/251740402572788585/93b91f91f1164cb8a03cdafef9a48e31/artifacts
+end_time: 1771502802137
+entry_point_name: ''
+experiment_id: '251740402572788585'
+lifecycle_stage: active
+run_id: 93b91f91f1164cb8a03cdafef9a48e31
+run_name: Polynomial_Regression_Degree_2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771502798949
+status: 3
+tags: []
+user_id: thisi
